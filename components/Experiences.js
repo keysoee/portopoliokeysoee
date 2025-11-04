@@ -15,7 +15,7 @@ const experienceData = [
       'Focused on rapid development and creating a fully responsive design to serve customers.'
     ],
     technologies: 'React.js, Tailwind CSS',
-    image: '/acmobil.jpeg'
+    image: '/acmobil.png'
   },
   {
     role: 'Front End Developer - Volunteer',

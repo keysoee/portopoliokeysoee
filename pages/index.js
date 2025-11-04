@@ -14,7 +14,6 @@ import Contact from '../components/Contact';
 
 export default function Home() {
   const [currentMedia, setCurrentMedia] = useState(0);
-  
   const mediaItems = [
     { type: 'video', src: '/keyy.mp4' },
     { type: 'image', src: '/keyy1.jpeg' }
@@ -25,7 +24,7 @@ export default function Home() {
       setCurrentMedia((prev) => (prev + 1) % mediaItems.length);
     }, 10000); // Ganti setiap 10 detik (lebih lama)
     return () => clearInterval(interval);
-  }, [mediaItems.length]);
+  }, []);
 
   const nextMedia = () => {
     setCurrentMedia((prev) => (prev + 1) % mediaItems.length);

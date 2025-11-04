@@ -8,6 +8,12 @@
 
 html, body, #__next {
   height: 100%;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
@@ -16,6 +22,8 @@ body {
   padding: 0;
   background-color: var(--bg);
   color: var(--text);
+  width: 100%;
+  position: relative;
 }
 
 .container {
@@ -31,5 +39,17 @@ a {
 
 a:hover {
   text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
 }
 

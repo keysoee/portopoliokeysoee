@@ -143,10 +143,12 @@
 @media (max-width: 768px) {
   .publicationsList {
     grid-template-columns: 1fr;
+    gap: 1.2rem;
   }
 
   .publicationItem {
     padding: 1.3rem;
+    border-left-width: 3px;
   }
 
   .headerContent h3 {
@@ -157,5 +159,12 @@
     width: 45px;
     height: 45px;
     font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .publicationItem {
+    border-left: none;
+    border-top: 3px solid var(--primary);
   }
 }
